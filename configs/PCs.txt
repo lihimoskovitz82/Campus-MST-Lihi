@@ -1,0 +1,7 @@
+# PC10 (VLAN 10, connected to ACC1 Et0/0)
+sudo ifconfig eth0 192.168.10.10 netmask 255.255.255.0 up
+sudo route add default gw 192.168.10.1
+
+# PC20 (VLAN 20, connected to ACC2 Et0/0)
+sudo ifconfig eth0 192.168.20.10 netmask 255.255.255.0 up
+sudo route add default gw 192.168.20.1
